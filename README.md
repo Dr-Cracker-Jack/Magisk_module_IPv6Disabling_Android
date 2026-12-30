@@ -1,4 +1,5 @@
 Here the main code witout the magisk implementation :
+Your phone need to be rooted...
 
 #!/system/bin/sh
 
